@@ -1,0 +1,28 @@
+pre{
+   font-style: initial;
+   border: 55px;
+   border-radius: 3cm ;
+   height: 4cm;
+   text-align: center;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}body{
+   border-radius: 15px;
+   border: 20px 32px;
+   background-color: aqua;
+   font-size: 55px;
+   background-attachment: fixed;
+   background-repeat: no-repeat;
+   background-size: cover;
+    }p4{
+      font-style: italic;
+      color: red;
+    }p5{
+      font-style: italic;
+      color: red;
+    }
+
+
+
+
+
+
